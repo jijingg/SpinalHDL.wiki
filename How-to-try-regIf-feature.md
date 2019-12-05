@@ -5,7 +5,7 @@ But you can try and look it.
 ```sh
 git clone https://github.com/jijingg/SpinalHDL
 cd SpinalHDL
-git co regif
+git checkout regif
 sbt clean publishLocal 
 ```
 
